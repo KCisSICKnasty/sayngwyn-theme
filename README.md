@@ -112,3 +112,5 @@ Two things in the theme are not under the MIT licence:
   must remove or replace it. See `src/marks/NOTICE.txt`.
 - **Sayngwyn Serif** (`src/fonts/SayngwynSerif-Regular.ttf`, used to draw "RUN") is under the SIL Open Font License 1.1;
   see `src/fonts/OFL.txt`. The font file isn't part of the theme download.
+
+The theme's licence doesn't cover the sayngwyn skull mark or page art. Existing permissions still apply.
